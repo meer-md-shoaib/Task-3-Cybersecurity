@@ -76,44 +76,6 @@ The analysis was performed on my own Windows 11 system using a Wi-Fi network in 
 
 ---
 
-# 📸 Analysis Screenshots
-
-## 🌍 HTTP Traffic
-
-![HTTP](HTTP%20Traffic.png)
-
----
-
-## 🌐 DNS Traffic
-
-![DNS](DNS%20Traffic.png)
-
----
-
-## 🔄 TCP Three-Way Handshake
-
-![TCP](TCP%20Three-Way%20Handshake.png)
-
----
-
-## 📡 ARP Packets
-
-![ARP](ARP%20Packets.png)
-
----
-
-## 🔐 TLS Encrypted Traffic
-
-![TLS](TLS%20Encrypted%20Traffic.png)
-
----
-
-## ⚠️ Suspicious Packet Analysis
-
-![Suspicious](Suspicious%20Packets.png)
-
----
-
 # 📊 Key Findings
 
 ✅ Successfully captured HTTP traffic
